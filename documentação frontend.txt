@@ -1,0 +1,5 @@
+para instalar as dependências do projeto - npm i
+
+para iniciar o projeto - npm run dev
+
+para fazer login no projeto - email: teste@activecontrol.com, senha: activecontrol

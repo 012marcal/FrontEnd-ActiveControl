@@ -1,0 +1,75 @@
+[
+  {
+    "id": 1,
+    "ativo": "Teclado",
+    "ano": 2024,
+    "manutencao": "13/05/2024",
+    "preco": 250.0,
+    "categoria": "Perifericos",
+    "status": "Bom"
+  },
+  {
+    "id": 2,
+    "ativo": "Notebook",
+    "ano": 2024,
+    "manutencao": "22/05/2024",
+    "preco": 10000.0,
+    "categoria": "Hardware",
+    "status": "Bom"
+  },
+  {
+    "id": 3,
+    "ativo": "Celular",
+    "ano": 2020,
+    "manutencao": "15/06/2024",
+    "preco": 2500.0,
+    "categoria": "Hardware",
+    "status": "Manutenção"
+  },
+  {
+    "id": 4,
+    "ativo": "Mouse",
+    "ano": 2024,
+    "manutencao": "06/09/2024",
+    "preco": 99.0,
+    "categoria": "Perifericos",
+    "status": "Manutenção"
+  },
+  {
+    "id": 5,
+    "ativo": "Headset",
+    "ano": 2024,
+    "manutencao": "25/09/2024",
+    "preco": 200.0,
+    "categoria": "Perifericos",
+    "status": "Danificado"
+  },
+  {
+    "id": 6,
+    "ativo": "Suporte Notebook",
+    "ano": 2024,
+    "manutencao": "04/10/2024",
+    "preco": 149.0,
+    "categoria": "Perifericos",
+    "status": "Bom"
+  },
+  {
+    "id": 7,
+    "ativo": "MousePad",
+    "ano": 2024,
+    "manutencao": null,
+    "preco": 50.0,
+    "categoria": "Perifericos",
+    "status": "Bom"
+  },
+
+  {
+    "id": 8,
+    "ativo": "MousePad",
+    "ano": 2024,
+    "manutencao": null,
+    "preco": 50.0,
+    "categoria": "Perifericos",
+    "status": "Bom"
+  }
+]
